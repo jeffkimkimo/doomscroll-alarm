@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+
+# Models / large assets
+models/*.onnx
+models/*.pb
+models/*.pbtxt
+models/*.caffemodel
+models/*.tar.gz
+
+# Videos
+*.mp4
